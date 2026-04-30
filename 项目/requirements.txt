@@ -1,0 +1,10 @@
+requirements.txt
+
+Flask
+transformers
+spacy
+celeryFlasktransformersspacecycelery
+
+然后运行：
+
+pip install -r requirements.txt
